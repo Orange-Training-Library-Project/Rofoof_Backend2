@@ -1,6 +1,6 @@
 const db = require('../config/firebase');
 
-// كل الكتب + بحث + فلترة
+
 const getBooks = async (req, res) => {
   const snapshot = await db.ref('books').once('value');
   let books = Object.entries(snapshot.val() || {})
